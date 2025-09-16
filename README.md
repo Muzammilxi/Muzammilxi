@@ -4,9 +4,12 @@
 
 # 👋 Hi, I'm Muzammil Akhtar  
 
-<h3>
-  <span style="color:#1E90FF">SOC Analyst · Blue Teamer · Threat Hunter</span>
-</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/SOC%20Analyst-Blue?style=for-the-badge&color=1E90FF">
+  <img src="https://img.shields.io/badge/Blue%20Teamer-1E90FF?style=for-the-badge&color=1E90FF">
+  <img src="https://img.shields.io/badge/Threat%20Hunter-1E90FF?style=for-the-badge&color=1E90FF">
+</p>
+
 
 </div>
 
