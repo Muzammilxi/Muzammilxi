@@ -1,90 +1,90 @@
-# 👋 Hi, I’m Muzammil Akhtar  
-**Exploring the Cyberspace**  
-📍 Islamabad, Pakistan  
-📫 muzammilakhtar13@gmail.com  
-📞 +92 302 8562264  
+<!-- PROFILE README for your GitHub -->
+
+<div align="center">
+  
+  # 👋 Hi, I'm Muzammil Akhtar  
+  *Exploring the Cyberspace*  
+  📍 Islamabad, Pakistan  
+  📫 muzammilakhtar13@gmail.com  
+  📞 +92 302 8562264  
+
+</div>
 
 ---
 
-## 🧑‍🎓 About Me
+## 🧑‍💻 About Me
 
-As a professionally driven, passionate, and creative individual who loves exploring and is always ready to learn and implement. I love to design and program things and then also discover flaws in them. Highly motivated towards technologies that are currently emerging in the world.
-
----
-
-## 💼 Work Experience
-
-**Research Officer** — Pakistan Air Force (On site)  
-*June 2024 – August 2024*  
-Non-Disclosure  
+Passionate learner and creator in cybersecurity. I design, program, break, and explore systems to understand how they work and how to make them secure. Always seeking challenges in Networks, OSINT, Forensics, Cryptography etc.
 
 ---
 
-## 🎓 Education
+## ⚙️ Skills & Tools
 
-- **Air University** — Bachelor’s Degree in Cyber Security (2022 - present)  
-- **Fazaia Intermediate College, E-9 Islamabad** — FSc (2020 - 2022)  
-- **Fazaia Intermediate College, E-9 Islamabad** — Matric (2018 - 2020)  
+Here's some of the languages, frameworks, and tools I work with:
 
----
-
-## 🛠 Skills
-
-Proficient in:  
-C++, C, Python, TCP/IP, DNS, VPN, Firewalls, Network Protocols, OSINT, Steganography, Cryptography, Forensics, Windows, Linux/Ubuntu, Blue Teaming, SOC, Mobile / Computer Forensics
-
----
-
-## 🧪 Research Papers
-
-1. Advantages and Disadvantages of Quantum Computing (LaTeX Format)  
-2. UAV and Drone Forensics  
+[![C++](https://img.shields.io/badge/C++-14-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)]()
+[![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=white)]()
+[![Linux](https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=white)]()
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)]()
+[![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)]()
+[![Wireshark](https://img.shields.io/badge/Wireshark-004E8F?style=for-the-badge&logo=wireshark&logoColor=white)]()
+[![Cryptography](https://img.shields.io/badge/Cryptography-008000?style=for-the-badge&logo=n/a&logoColor=white)]()
 
 ---
 
-## 📚 Projects
+## 🧪 Projects & Research
 
-- **Computer Forensics Tool** — A Python toolkit that checks for disc type, extracts cookies, passwords, and other forensic data.  
-- **Mobile Forensics Tool** — Software/hardware toolkit for extracting and preserving digital evidence from mobile devices.  
-- **OSINT CNIC Lookup Tool** — A C++-based tool to lookup CNIC info from breached databases.  
-- **Python-based Gaming Arcade** — Three games built with C++ + SFML, levels, etc.  
-- **Firewall** — C#-based firewall with traffic monitoring, packet inspection, alert system.  
-- **Social Media Forensics Toolkit** — Final year project; extracts & analyzes evidence from social media platforms.  
-
----
-
-## 🌐 Society + Leadership
-
-- Blue Team Lead — AUCSS, Air University (2025 - 2026) — Developed “Sherlock” challenges  
+| Project / Paper | Description |
+|------------------|-------------|
+| **Computer Forensics Tool** | A Python toolkit that checks disk type, extracts cookies, passwords, & other forensic data. |
+| **Mobile Forensics Tool** | Toolkit for extracting & preserving digital evidence from mobile devices. |
+| **OSINT CNIC Lookup Tool** | C++-based tool to lookup CNIC info from breached datasets. |
+| **Social Media Forensics Toolkit** | Final Year Project: Extracts & analyzes evidence from social media platforms. |
+| **Gaming Arcade** | C++ games using SFML etc. |
+| **Firewall** | C# firewall with traffic monitoring and packet inspection. |
 
 ---
 
-## 📜 Certifications
+## 🎓 Education & Experience
 
-- Certified in Cybersecurity (ISC²) — Threat Hunting, Business Continuity Plan, Incident Response  
-- Introduction to Cybersecurity (Cisco) — Attacks, Linux, Mitigation  
-- Cyber Threat Management (Cisco) — Incident Response Techniques  
-- Ethical Hacker — Hacking labs, Web essentials  
-- Foundations of Business and Entrepreneurship  
-- Information Security Associate — ISO/IEC 27001:22 etc.  
-- MCBTA [Multi-Cloud Blue Team Analyst] — Elastic SIEM, CloudTrail, CloudWatch, Security Center, Threat Hunting, Log Analysis etc.  
+- **Air University** — Bachelor’s in Cyber Security (2022 - present)  
+- **Pakistan Air Force** — Research Officer (June 2024 - Aug 2024) (On site)  
+- F..Sc and Matric from Fazaia Intermediate College, Islamabad  
 
 ---
 
-## 🏆 Achievements & CTFs
+## 🏆 Achievements & Certifications
 
-- Byteboltsec CTF (Air University), Sept 2023 — Team 15th, 1800 pts; Individual 6th (1800 pts)  
-- Cyber Sleuth Quest (SS-CASE-IT), Dec 2023 — Team Aim-7’s secured 10th  
-- SOFTEC'24 CTF (FAST NUCES), Feb 2024 — 7th place, 530 pts  
-- Bandits CTF (Air University), March 2024 — Team Aim-7’s 12th  
-- GEOINT (Air University), May 2024 — Strong performance  
-- Air Nexus CTF 2024 — Runner up (Team Aim-7’s)  
+- Byteboltsec CTF (Air University) — Team: 15th, Individual: 6th, 1800 pts  
+- Cyber Sleuth Quest (SS-CASE-IT) — Team Aim-7’s secured 10th  
+- SOFTEC'24 CTF (FAST NUCES) — 7th place, 530 pts  
+
+**Certifications:**
+
+- ISC² Cybersecurity Certified: Threat Hunting, Incident Response, Business Continuity  
+- Cisco: Introduction to Cybersecurity, Cyber Threat Management  
+- Ethical Hacker Certification  
+- Information Security Associate (ISO/IEC 27001:22) etc.
+
+---
+
+## 📊 GitHub Stats
+
+![Muzammil’s GitHub Stats](https://github-readme-stats.vercel.app/api?username=muzammilak&show_icons=true&theme=radical)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=muzammilak&layout=compact&theme=radical)
 
 ---
 
-## ⚙️ Tools & Tech
+## 📬 Connect with Me
 
-(List any tools/badges you like to include, e.g., Git, Docker, etc. You could also show GitHub Stats or top languages.)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-linkedin-profile)  
+[![Telegram](https://img.shields.io/badge/Telegram-0088CC?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/yourTelegram)  
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/muzammilak)
 
 ---
+
+## 🔭 What I’m Currently Doing
+
+Trying out new things in OSINT, Firmware Analysis, and building personal projects.  
 
