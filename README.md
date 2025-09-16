@@ -1,14 +1,15 @@
 <!-- PROFILE README for your GitHub -->
 
 <div align="center">
-  
-  # 👋 Hi, I'm Muzammil Akhtar  
-  *Exploring the Cyberspace*  
-  📍 Islamabad, Pakistan  
-  📫 muzammilakhtar13@gmail.com  
-  📞 +92 302 8562264  
+
+# 👋 Hi, I'm Muzammil Akhtar  
+
+<h3>
+  <span style="color:#1E90FF">SOC Analyst · Blue Teamer · Threat Hunter</span>
+</h3>
 
 </div>
+
 
 ---
 
